@@ -1,1 +1,0 @@
-## The Components of robot
