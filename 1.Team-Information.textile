@@ -1,4 +1,6 @@
-# 
-<img width="1082" height="294" alt="Screenshot 2025-10-18 170807" src="https://github.com/user-attachments/assets/0413a2bb-a1bf-4a19-978c-caf6d612db21" />
-
-
+| SL.NO | NAME                  | SRN          | ROLL.NO |
+|-------|------------------------|--------------|----------|
+| 01.   | SEEMA HAVERI          | 01FE25BBT042 | 2642     |
+| 02.   | POOJA BASAVARAJ GOWDA | 01FE25BBT08  | 2608     |
+| 03.   | LAXMIKANTH NAGANUR    | 0FE25BBT051  | 2651     |
+| 04.   | APEKSHA               | 0FE25BBT001  | 2601     |
