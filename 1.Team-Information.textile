@@ -1,6 +1,6 @@
 | SL.NO | NAME                  | SRN          | ROLL.NO  |
 |       |                       |              |          |
 | 01.   | SEEMA HAVERI          | 01FE25BBT042 | 2642     |
-| 02.   | POOJA BASAVARAJ GOWDA | 01FE25BBT08  | 2608     |
+| 02.   | POOJA BASAVARAJ GOWDA | 01FE25BBT008  | 2608     |
 | 03.   | LAXMIKANTH NAGANUR    | 0FE25BBT051  | 2651     |
 | 04.   | APEKSHA               | 0FE25BBT001  | 2601     |
